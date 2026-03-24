@@ -1,0 +1,102 @@
+body{
+    max-width: 1200px;
+    margin: auto;
+    background-color: gray;
+}
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    color: cyan;
+}
+
+Main{
+    display: grid;
+    grid-template-areas: 
+    "h h h"
+    "b a a"
+    "f f f"
+    ;
+}
+;   
+header{
+    border: 5px solid black;
+    grid-area: h;
+    font-size: 2vw;
+    font-weight: bold;
+}
+nav{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding: 10px;
+}
+nav a{
+    padding: 10px;
+    text-decoration: none;
+    border: 1px solid black;
+}
+section{
+    border: 5px solid black;
+    padding: 10px;
+    text-align: justify;
+}
+footer{
+    border: 5px solid black;
+}
+article section{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+article{
+    border: 5px solid black;
+    text-align: center;
+    grid-area: a;
+    font-size: 12px;
+}
+img{
+    border-radius: 20%;
+    padding: 10px;
+    width: 100%;
+}
+aside{
+  grid-area: b;
+  font-size: 12px;
+
+}
+h1{
+    letter-spacing: 2pt;
+}
+aside h3{
+    font-style: italic;
+}
+footer{
+    grid-area: f;
+    text-align: center;
+}
+@media screen and (max-width:800px) {
+    .valaszto{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    Main{
+        display: grid;
+        grid-template-areas: 
+        "h h h"
+        "a a a"
+        "b b b"
+        "f f f"
+        ;
+    }
+    article section{
+        display: grid;
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    body{
+        max-width: 100%;
+    }
+}
+a:hover{
+    color: cyan;
+    background-color: aquamarine;
+}
